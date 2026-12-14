@@ -1,0 +1,45 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000"><meta name="color-scheme" content="dark">
+<title>JGBalibrea</title>
+<meta name="description" content="JGBalibrea · Aplicaciones móviles.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#000}
+body{min-height:100vh;color:#f5f5f7;background:#000;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:-20% -10% auto;height:70vh;pointer-events:none;
+ background:radial-gradient(60% 60% at 50% 0%,rgba(120,130,255,.16),transparent 70%),radial-gradient(40% 50% at 80% 10%,rgba(255,140,60,.08),transparent 70%)}
+main{position:relative;max-width:980px;margin:0 auto;padding:18vh 28px 80px;display:flex;flex-direction:column;min-height:100vh}
+.hero{text-align:center;animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+h1{font-size:clamp(48px,9vw,96px);font-weight:600;letter-spacing:-.045em;line-height:1;
+ background:linear-gradient(180deg,#fff 30%,#8e8e93);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{margin-top:20px;font-size:clamp(17px,2.2vw,21px);color:#86868b;letter-spacing:-.01em}
+.apps{margin-top:12vh;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{position:relative;display:flex;flex-direction:column;gap:18px;padding:28px;border-radius:28px;text-decoration:none;color:inherit;
+ background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);
+ overflow:hidden;transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .4s;animation:up 1s cubic-bezier(.2,.7,.2,1) both}
+.card:nth-child(2){animation-delay:.12s}
+.card::before{content:"";position:absolute;inset:-40% -40% auto auto;width:260px;height:260px;border-radius:50%;background:var(--glow);filter:blur(60px);opacity:.35;transition:opacity .5s}
+a.card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.16)}a.card:hover::before{opacity:.6}
+.icon{position:relative;width:64px;height:64px;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.card h2{position:relative;font-size:24px;font-weight:600;letter-spacing:-.02em}
+.card p{position:relative;color:#86868b;font-size:16px;line-height:1.45}
+.more{position:relative;margin-top:auto;font-size:15px;color:#f5f5f7;opacity:.85}.more span{display:inline-block;transition:transform .3s}a.card:hover .more span{transform:translateX(4px)}
+.soon{--glow:#5e5ce6;border-style:dashed;border-color:rgba(255,255,255,.1)}
+.soon .icon{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;font-size:26px;color:#636366;box-shadow:none}
+.soon h2{color:#a1a1a6}
+footer{margin-top:auto;padding-top:96px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#6e6e73;border-top:1px solid rgba(255,255,255,.06);padding-bottom:4px}
+footer{padding-top:24px;margin-top:14vh}footer a{color:#a1a1a6;text-decoration:none;transition:color .2s}footer a:hover{color:#fff}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<section class="hero"><h1>JGBalibrea</h1><p class="tag">Aplicaciones pensadas para el día a día.</p></section>
+<section class="apps">
+<a class="card" style="--glow:#ff8a2a" href="https://jgbalibrea.github.io/camionav/">
+<img class="icon" src="data:image/png;base64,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" alt="">
+<h2>CamioNav</h2><p>El GPS para camioneros. Rutas según tu vehículo, avisos en directo, gasóleo barato y tacógrafo.</p>
+<span class="more">Descubrir <span>→</span></span></a>
+<div class="card soon"><div class="icon">+</div><h2>Próximamente</h2><p>Nuevas aplicaciones en camino.</p></div>
+</section>
+<footer><span>© 2026 JGBalibrea</span><a href="mailto:jgbalibrea@icloud.com">jgbalibrea@icloud.com</a></footer>
+</main></body></html>
